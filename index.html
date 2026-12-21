@@ -1,291 +1,172 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Happy Birthday Mim ❤️</title>
-<link rel="stylesheet" href="style.css">
+<title>Happy Birthday Emon Vai ❤️</title>
+
+<style>
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+body{
+ background:#080808;
+ color:white;
+ font-family:Arial,sans-serif;
+ text-align:center;
+ min-height:100vh;
+}
+
+header{
+ padding:20px 12px;
+ background:#14110c;
+ border-bottom:1px solid #b68b36;
+}
+
+.logo{
+ color:#f5d47a;
+ font-size:17px;
+ font-weight:bold;
+ letter-spacing:2px;
+}
+
+nav{
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ gap:18px;
+ margin-top:18px;
+}
+
+nav a{
+ color:white;
+ text-decoration:none;
+ font-size:13px;
+}
+
+nav a:hover{
+ color:#f5d47a;
+}
+
+.hero{
+ min-height:82vh;
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ justify-content:center;
+ padding:30px 18px;
+ background:radial-gradient(circle at top,#49351b,#080808 70%);
+}
+
+.small{
+ color:#d8b45b;
+ letter-spacing:4px;
+ font-size:11px;
+}
+
+h1{
+ color:#f5d47a;
+ font-size:39px;
+ margin-top:30px;
+}
+
+.name{
+ font-size:36px;
+ font-weight:bold;
+ margin-top:15px;
+}
+
+.cake{
+ font-size:90px;
+ margin:35px 0;
+ animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+ 50%{transform:translateY(-12px)}
+}
+
+.description{
+ color:#ccc;
+ line-height:1.9;
+ font-size:15px;
+}
+
+.btn{
+ display:inline-block;
+ margin-top:30px;
+ padding:15px 28px;
+ background:linear-gradient(45deg,#b8860b,#ffe08a);
+ color:#17100a;
+ border-radius:30px;
+ text-decoration:none;
+ font-weight:bold;
+ font-size:14px;
+}
+
+footer{
+ padding:25px;
+ color:#b99b5e;
+ font-size:13px;
+}
+
+@media(max-width:380px){
+ h1{font-size:32px}
+ .name{font-size:29px}
+}
+</style>
 </head>
 
 <body>
 
-<audio id="music" loop>
-    <source src="birthday.mp3" type="audio/mpeg">
-</audio>
+<header>
 
-<!-- PAGE 1 -->
-<section class="page active" id="page1">
-    <div class="welcome">
-        <div class="glow-text">HAPPY BIRTHDAY</div>
-        <div class="mim-glow">Dear Mim ❤️</div>
-        <div class="love-small">❤️ 💕 ❤️</div>
-        <p>Someone has prepared a little surprise for you...</p>
-        <button onclick="startStory()">Open Surprise ❤️</button>
-    </div>
-</section>
+ <div class="logo">🎂 BIRTHDAY SPECIAL</div>
 
-<!-- PAGE 2 : ROBOT -->
-<section class="page" id="page2">
-    <div class="robot-scene">
-        <div class="scene-title">Wait... Someone is coming 👀</div>
+ <nav>
+  <a href="index.html">HOME</a>
+  <a href="memories.html">MEMORIES</a>
+  <a href="letter.html">LETTER</a>
+  <a href="surprise.html">SURPRISE</a>
+ </nav>
 
-        <div class="walking-area">
-            <div class="robot-walking">
+</header>
 
-                <div class="antenna">❤️</div>
+<main class="hero">
 
-                <div class="robot-head">
-                    <div class="eye"></div>
-                    <div class="eye"></div>
-                    <div class="robot-mouth">⌣</div>
-                </div>
+ <div class="small">
+ A SPECIAL DAY FOR A SPECIAL PERSON
+ </div>
 
-                <div class="robot-body">❤️</div>
+ <h1>HAPPY BIRTHDAY</h1>
 
-                <div class="robot-arm left-arm"></div>
+ <div class="name">
+ EMON VAI ❤️
+ </div>
 
-                <div class="robot-arm right-arm">
-                    <div class="hand-gift">🎁</div>
-                </div>
+ <div class="cake">🎂</div>
 
-                <div class="leg leg1"></div>
-                <div class="leg leg2"></div>
+ <p class="description">
+ Today is your special day!<br>
+ Wishing you endless happiness and success.<br>
+ May Allah always keep you happy.
+ </p>
 
-            </div>
-        </div>
+ <a class="btn" href="memories.html">
+ LET'S START ✨
+ </a>
 
-        <p>Robot is bringing something for you... 🎁</p>
-    </div>
-</section>
+</main>
 
-<!-- PAGE 3 -->
-<section class="page" id="page3">
-    <div class="gift-page">
-        <div class="big-gift" onclick="openMainGift()">🎁</div>
-        <h2>A Gift For Mim ❤️</h2>
-        <p id="giftOpenText">Tap the gift to open it ❤️</p>
-    </div>
-</section>
-
-<!-- PAGE 4 -->
-<section class="page" id="page4">
-    <div class="letter">
-        <div class="letter-icon">💌</div>
-        <small>LETTER 01</small>
-        <h2>Dear Mim ❤️</h2>
-        <p>
-            তোমাকে আমার জীবনে পাওয়াটা
-            আমার জন্য সত্যিই অনেক সুন্দর
-            একটা ব্যাপার।
-            তোমার সাথে কাটানো ছোট ছোট
-            মুহূর্তগুলোও আমার কাছে
-            অনেক special। ❤️
-        </p>
-        <button onclick="nextLetter()">Next Letter ❤️</button>
-    </div>
-</section>
-
-<!-- PAGE 5 -->
-<section class="page" id="page5">
-    <div class="letter">
-        <div class="letter-icon">💗</div>
-        <small>LETTER 02</small>
-        <h2>একটা কথা বলি? ❤️</h2>
-        <p>
-            তুমি হাসলে আমারও ভালো লাগে।
-            তুমি খুশি থাকলে আমার মনটাও
-            ভালো হয়ে যায়।
-            তোমার মুখের হাসিটা সবসময়
-            এমনই থাকুক—
-            এটাই আমার চাওয়া। ❤️
-        </p>
-        <button onclick="nextLetter()">Next Letter 💕</button>
-    </div>
-</section>
-
-<!-- PAGE 6 -->
-<section class="page" id="page6">
-    <div class="letter">
-        <div class="letter-icon">🌸</div>
-        <small>LETTER 03</small>
-        <h2>আমার একটা চাওয়া... ❤️</h2>
-        <p>
-            জীবনের যত birthday আসবে,
-            তার অনেকগুলোতেই যেন তোমাকে
-            এভাবেই wish করতে পারি।
-            তোমার special দিনগুলোকে
-            special করে রাখতে পারি। ❤️
-        </p>
-        <button onclick="nextLetter()">Final Letter 💗</button>
-    </div>
-</section>
-
-<!-- PAGE 7 -->
-<section class="page" id="page7">
-    <div class="letter">
-        <div class="letter-icon">❤️</div>
-        <small>FINAL LETTER</small>
-        <h2>Dear Mim ❤️</h2>
-        <p>
-            সবসময় ভালো থেকো,
-            হাসিখুশি থেকো।
-            তোমার প্রতিটা স্বপ্ন পূরণ হোক,
-            আর তোমার প্রতিটা birthday
-            আগেরটার চেয়েও সুন্দর হোক।
-            ❤️
-        </p>
-        <h3>You Are Very Special ❤️</h3>
-        <button onclick="showTapGift()">One More Surprise ❤️</button>
-    </div>
-</section>
-
-<!-- PAGE 8 -->
-<section class="page" id="page8">
-    <div class="tap-gift">
-        <div class="tap-title">One Last Surprise ❤️</div>
-
-        <div class="tap-gift-box" onclick="openFinalGift()">
-            🎁
-        </div>
-
-        <h2>Tap To Open Gift ❤️</h2>
-        <p>Something beautiful is waiting for you...</p>
-    </div>
-</section>
-
-<!-- PAGE 9 -->
-<section class="page final-page" id="page9">
-    <div class="final">
-        <div class="final-cake">🎂</div>
-
-        <div class="final-happy">
-            Happy Birthday Pookie ❤️
-        </div>
-
-        <div class="jahid">
-            Dear Jamai ❤️
-        </div>
-
-        <div class="hearts-line">
-            ❤️ 💕 ❤️
-        </div>
-
-        <div class="final-robot">
-            🤖🎁
-        </div>
-    </div>
-</section>
-
-<!-- PAGE 10 -->
-<section class="page one-more-page" id="page10">
-    <div class="one-more">
-        <div class="one-more-title">
-            One More Thing... ❤️
-        </div>
-
-        <p>
-            Before you go, there are a few little
-            surprises for you...
-        </p>
-
-        <button onclick="nextPage()">Open ❤️</button>
-    </div>
-</section>
-
-<!-- PAGE 11 -->
-<section class="page" id="page11">
-    <div class="extra-card">
-        <div class="extra-icon">💌</div>
-
-        <h2>Open When You Miss Me ❤️</h2>
-
-        <p>
-            তখন শুধু একটু হাসবে...
-            আর মনে করবে,
-            somewhere someone is wishing
-            that you are happy. ❤️
-        </p>
-
-        <button onclick="nextPage()">Next 💕</button>
-    </div>
-</section>
-
-<!-- PAGE 12 -->
-<section class="page" id="page12">
-    <div class="extra-card">
-        <div class="extra-icon">🫂</div>
-
-        <h2>When You're Sad 💕</h2>
-
-        <p>
-            মন খারাপ বেশিক্ষণ রাখবে না।
-            একটু হাসবে,
-            একটু নিজের যত্ন নেবে,
-            আর মনে রাখবে—
-            তুমি অনেক special। ❤️
-        </p>
-
-        <button onclick="nextPage()">Next 💗</button>
-    </div>
-</section>
-
-<!-- PAGE 13 -->
-<section class="page" id="page13">
-    <div class="extra-card">
-        <div class="extra-icon">😆</div>
-
-        <h2>Need A Smile? ❤️</h2>
-
-        <p>
-            এই যে...
-            এত serious হওয়ার দরকার নেই! 😌
-            একটু smile করো তো! ❤️
-        </p>
-
-        <button onclick="nextPage()">Next ❤️</button>
-    </div>
-</section>
-
-<!-- PAGE 14 -->
-<section class="page" id="page14">
-    <div class="extra-card">
-        <div class="extra-icon">📸</div>
-
-        <h2>Our Little Memories ❤️</h2>
-
-        <p>
-            আমাদের ছোট ছোট সুন্দর
-            মুহূর্তগুলোই একদিন
-            সবচেয়ে সুন্দর memories হয়ে থাকবে। ❤️
-        </p>
-
-        <button onclick="nextPage()">One Secret 🎁</button>
-    </div>
-</section>
-
-<!-- PAGE 15 -->
-<section class="page" id="page15">
-    <div class="extra-card">
-        <div class="extra-icon secret-gift">🎁</div>
-
-        <h2>Secret Surprise 👀</h2>
-
-        <p>
-            You found the secret! ❤️
-        </p>
-
-        <button onclick="nextPage()">Open Secret ❤️</button>
-    </div>
-</section>
-
-<!-- PAGE 16 -->
-<section class="page final-message-page" id="page16">
-    <div class="final-message">
-        <h1>I Really Like It ❤️</h1>
-    </div>
-</section>
-
-<script src="script.js"></script>
+<footer>
+ Made With ❤️ Just For Emon Vai
+ <br><br>
+ © 2026 Birthday Special
+</footer>
 
 </body>
 </html>
