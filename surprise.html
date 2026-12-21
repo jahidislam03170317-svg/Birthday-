@@ -4,15 +4,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Surprise For Emon Vai 🎁</title>
 
 <style>
-*{
- margin:0;
- padding:0;
- box-sizing:border-box;
-}
+*{margin:0;padding:0;box-sizing:border-box}
 
 body{
  min-height:100vh;
@@ -24,7 +19,6 @@ body{
  justify-content:center;
  align-items:center;
  padding:20px;
- overflow-x:hidden;
 }
 
 .container{
@@ -34,7 +28,7 @@ body{
 
 .tag{
  color:#e8c66e;
- letter-spacing:4px;
+ letter-spacing:3px;
  font-size:11px;
 }
 
@@ -67,7 +61,7 @@ button{
 
 #message{
  display:none;
- margin-top:35px;
+ margin-top:30px;
  padding:25px 18px;
  border:1px solid #c49a43;
  border-radius:20px;
@@ -91,7 +85,7 @@ button{
 }
 
 .emoji{
- font-size:35px;
+ font-size:32px;
  margin-top:20px;
 }
 
@@ -132,7 +126,7 @@ button{
 <div class="gift">🎁</div>
 
 <button onclick="openGift()">
- OPEN YOUR GIFT 🎉
+OPEN YOUR GIFT 🎉
 </button>
 
 <div id="message">
@@ -141,6 +135,7 @@ button{
 
 <p>
 Dear Emon Vai ❤️
+
 <br><br>
 
 আজকের এই বিশেষ দিনে তোমার জন্য
@@ -169,9 +164,7 @@ HAPPY BIRTHDAY EMON VAI!
 
 </div>
 
-<a class="back" href="index.html">
-← BACK TO HOME
-</a>
+<a class="back" href="index.html">← BACK TO HOME</a>
 
 </div>
 
@@ -185,13 +178,13 @@ function openGift(){
  for(let i=0;i<45;i++){
 
   let item=document.createElement("div");
-
   item.className="confetti";
 
-  item.innerHTML=emojis[Math.floor(Math.random()*emojis.length)];
+  item.innerHTML=emojis[
+   Math.floor(Math.random()*emojis.length)
+  ];
 
   item.style.left=Math.random()*100+"%";
-
   item.style.animationDuration=(3+Math.random()*3)+"s";
 
   document.body.appendChild(item);
