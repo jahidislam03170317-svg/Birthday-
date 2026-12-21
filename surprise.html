@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Surprise For Emon Vai 🎁</title>
+
+<style>
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+body{
+ min-height:100vh;
+ background:radial-gradient(circle at top,#49351b,#080808 75%);
+ color:white;
+ font-family:Arial,sans-serif;
+ text-align:center;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ padding:20px;
+ overflow-x:hidden;
+}
+
+.container{
+ width:100%;
+ max-width:450px;
+}
+
+.tag{
+ color:#e8c66e;
+ letter-spacing:4px;
+ font-size:11px;
+}
+
+h1{
+ color:#f5d47a;
+ font-size:32px;
+ margin:25px 0;
+}
+
+.gift{
+ font-size:110px;
+ margin:35px 0;
+ animation:float 2s infinite;
+}
+
+@keyframes float{
+ 50%{transform:translateY(-15px) rotate(5deg)}
+}
+
+button{
+ border:none;
+ padding:16px 30px;
+ border-radius:30px;
+ background:linear-gradient(45deg,#b8860b,#ffe08a);
+ color:#17100a;
+ font-weight:bold;
+ font-size:15px;
+ cursor:pointer;
+}
+
+#message{
+ display:none;
+ margin-top:35px;
+ padding:25px 18px;
+ border:1px solid #c49a43;
+ border-radius:20px;
+ background:#17130e;
+ animation:show 1s ease;
+}
+
+@keyframes show{
+ from{opacity:0;transform:scale(.5)}
+ to{opacity:1;transform:scale(1)}
+}
+
+#message h2{
+ color:#f5d47a;
+ margin-bottom:18px;
+}
+
+#message p{
+ color:#eee;
+ line-height:2;
+}
+
+.emoji{
+ font-size:35px;
+ margin-top:20px;
+}
+
+.back{
+ display:block;
+ margin-top:30px;
+ color:#f5d47a;
+ text-decoration:none;
+}
+
+.confetti{
+ position:fixed;
+ top:-30px;
+ font-size:25px;
+ animation:fall 4s linear forwards;
+ pointer-events:none;
+}
+
+@keyframes fall{
+ to{
+  transform:translateY(110vh) rotate(500deg);
+  opacity:0;
+ }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="tag">A LITTLE SURPRISE FOR YOU</div>
+
+<h1>EMON VAI ❤️</h1>
+
+<p>Someone special has a gift for you!</p>
+
+<div class="gift">🎁</div>
+
+<button onclick="openGift()">
+ OPEN YOUR GIFT 🎉
+</button>
+
+<div id="message">
+
+<h2>🎂 HAPPY BIRTHDAY! 🎂</h2>
+
+<p>
+Dear Emon Vai ❤️
+<br><br>
+
+আজকের এই বিশেষ দিনে তোমার জন্য
+রইল অনেক অনেক দোয়া ও ভালোবাসা।
+
+<br><br>
+
+আল্লাহ তোমার জীবন সুখ, শান্তি,
+সুস্থতা ও সফলতায় ভরিয়ে দিন।
+
+<br><br>
+
+সবসময় ভালো থেকো,
+হাসিখুশি থেকো।
+
+<br><br>
+
+You are truly special!
+</p>
+
+<div class="emoji">🎉 🎂 🎈 ❤️</div>
+
+<h2 style="margin-top:20px">
+HAPPY BIRTHDAY EMON VAI!
+</h2>
+
+</div>
+
+<a class="back" href="index.html">
+← BACK TO HOME
+</a>
+
+</div>
+
+<script>
+function openGift(){
+
+ document.getElementById("message").style.display="block";
+
+ let emojis=["🎉","✨","💛","🎈","❤️","🎊"];
+
+ for(let i=0;i<45;i++){
+
+  let item=document.createElement("div");
+
+  item.className="confetti";
+
+  item.innerHTML=emojis[Math.floor(Math.random()*emojis.length)];
+
+  item.style.left=Math.random()*100+"%";
+
+  item.style.animationDuration=(3+Math.random()*3)+"s";
+
+  document.body.appendChild(item);
+
+  setTimeout(()=>item.remove(),6500);
+ }
+}
+</script>
+
+</body>
+</html>
